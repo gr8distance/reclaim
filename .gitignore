@@ -1,0 +1,17 @@
+# Swift / SPM
+.build/
+.swiftpm/
+Package.resolved
+
+# Xcode
+*.xcodeproj/
+*.xcworkspace/
+xcuserdata/
+DerivedData/
+
+# Generated assets (regenerate with: python3 Scripts/generate_icon.py)
+Resources/AppIcon.iconset/
+Resources/AppIcon_preview.png
+
+# macOS
+.DS_Store
